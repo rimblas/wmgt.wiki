@@ -1,6 +1,6 @@
 ## Walkabout Mini Golf Tournaments
 
 * [[Player Registration|New-players]]
-* [[Tournament Signup|tournamnet-signup]]
+* [[Tournament Signup|tournament-signup]]
 * Room Assignments
 * Score Submission
