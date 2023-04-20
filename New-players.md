@@ -10,9 +10,13 @@ Click on the "1. Register" option. Or click on the top right and select "Sign In
 
 That will take you to the login options, and you'll want to use "Discord"; the other login options are reserved for the Tournament Director and  Admin duties.
 
+<span>
 <img width="357" alt="WMGT Login" src="https://user-images.githubusercontent.com/2160702/233247587-4e9ff9b7-7507-4bf3-88ec-c3d892378219.png">
 
-You'll be taken to the Discord site, where you'll authenticate and let the system know who you are. The only information you'll be sharing is what we already see on Discord; Discord Name, Discord ID, and Discord Avatar.
+<img width="440" alt="Discord Prompt" src="https://user-images.githubusercontent.com/2160702/233252582-50315b0d-7a12-423f-8448-d830d4aa17dc.png">
+</span>
+
+You'll be taken to the Discord site to authenticate and let the system know who you are. The only information you'll be sharing is what we already see on Discord; Discord Name, Discord ID, and Discord Avatar.
 
 Then there can be two possibilities; you're either a returning player from previous seasons or a brand new player (yay!)
 
