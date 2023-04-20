@@ -1,3 +1,5 @@
+
+## Tournament Time Slots
 It's finally time to register for the next tournament. You will play as an individual (not a team) at one of 6 very specific times: 
 
 1. 00:00 UTC
