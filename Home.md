@@ -2,5 +2,5 @@
 
 * [[Player Registration|New-players]]
 * [[Tournament Signup|tournament-signup]]
-* Room Assignments
+* [[Room Assignments]]
 * Score Submission
