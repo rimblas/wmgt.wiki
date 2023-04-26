@@ -10,3 +10,6 @@ Go to **2. Rooms** to find out.  If you see the rooms before the assignment, you
 
 <img width="1400" alt="image" src="https://user-images.githubusercontent.com/2160702/233254107-e756d710-78a3-4ad0-a85e-903b314f8293.png">
 
+There's a small window before the rooms open that you may see the following message. It's rare and shouldn't last too long, but you can always refresh the page to see if the rooms have been assigned.
+
+<img width="1059" alt="image" src="https://user-images.githubusercontent.com/2160702/234649325-d50f6d8e-61dd-41a5-a3d0-7ce0bf0fb3f4.png">
