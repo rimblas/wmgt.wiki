@@ -14,6 +14,8 @@ Step 3 is "Enter Scores" will take you to a screen that looks like this:
 
 <img width="820" alt="image" src="https://user-images.githubusercontent.com/2160702/234644699-36df8bd7-2474-456c-8375-d696305a5ae2.png">
 
+The week (S09W01, S09W02, etc...) will be auto-populated and so will your name and room. There should be no need to change that.
+
 You'll select your scores for the Easy and Hard courses from the dropdown and click "Submit Round".
 
 At this point, you're done, all that's left to do is wait for all players to finish and see where you end up.
