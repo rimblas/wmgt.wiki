@@ -4,6 +4,7 @@
 * [[Tournament Signup|tournament-signup]]
 * [[Room Assignments]]
 * [[Score Submission]]
+* [[Push Notifications]]
 
 ### Analysis
 
