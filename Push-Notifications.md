@@ -21,7 +21,11 @@ If you open the site from link in discord it will NOT allow you to enable notifi
 
 * Open https://rimblas.com/wmgt
 * Click link in bottom right (compass icon) to open in safari.
+<img width="412" alt="Open-in-Safari" src="https://github.com/rimblas/wmgt/assets/2160702/380c86a7-b781-47bd-9b95-7ead1633d6f1">
+
 * In safari, click share icon and “add to Home Screen”
+<img width="412" alt="add to home screen" src="https://github.com/rimblas/wmgt/assets/2160702/82d749f0-ac16-40d4-8304-d1a719f5f773">
+
 * Launch app from Home Screen.
 * Enable notifications
 
