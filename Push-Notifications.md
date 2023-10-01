@@ -15,6 +15,17 @@ Once installed, the WMGT site will be available as an icon on your device.  You 
 <img width="412" alt="toggle-push-notifications" src="https://github.com/rimblas/wmgt/assets/2160702/d57559e7-4d37-42c2-9a88-290b2d5b6f7d">
 
 
+### iOS Quick Tips
+
+If you open the site from link in discord it will NOT allow you to enable notifications or add the site to your Home Screen (because you’re in discord webview and not safari). You have to:
+
+* Open https://rimblas.com/wmgt
+* Click link in bottom right (compass icon) to open in safari.
+* In safari, click share icon and “add to Home Screen”
+* Launch app from Home Screen.
+* Enable notifications
+
+
 ## What notifications will I get?
 
 Currently, the only notification is when the room assignment is made.  The notification will include the Room name and the people in your room.
